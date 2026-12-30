@@ -1,10 +1,10 @@
 # Inventrix: demonstração
 
-**[Abrir a demonstração](https://santohelber.github.io/inventrix-demo/)**
+**[Abrir a demonstração](https://santohelber.github.io/Inventrix-Demo/)**
 
 O Inventrix é um sistema de almoxarifado e estoque de setor. No dia a dia, responde em segundos: o que tem, onde está, o que vence, o que falta e quem pediu o quê.
 
-[![Tela de início da demonstração](imagens/inicio.png)](https://santohelber.github.io/inventrix-demo/)
+[![Tela de início da demonstração](imagens/inicio.png)](https://santohelber.github.io/Inventrix-Demo/)
 
 ## Como usar
 
